@@ -1,1 +1,1 @@
-Welcome to the Gearman-Monitor wiki!
+Gearman Monitor is a tool to watch [Gearman](http://gearman.org/) servers. Gearman server version, function queue and registered workers status is available. Several Gearman servers can be monitored at the same time. Server and function name filters can be applied.
